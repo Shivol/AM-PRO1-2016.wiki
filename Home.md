@@ -3,7 +3,7 @@
 ____
 Hopefully someday theese pages would be filled with relevant info.
 
-Just a list of class assignment for now:
+Just a list of class assignments for now:
 
 - [Лабораторная №1](https://github.com/Shivol/AM-PRO1-2016/tree/master/Hello2016)
 - [Лабораторная №2](https://github.com/Shivol/AM-PRO1-2016/tree/master/Funks2016)
